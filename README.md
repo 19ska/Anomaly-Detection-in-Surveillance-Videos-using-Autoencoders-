@@ -16,12 +16,15 @@ A comparative study of three autoencoder architectures for unsupervised anomaly 
 - Dataset not included in repo due to size (1.1GB) — download from link above and place in `UCSD_Anomaly_Dataset/`
 
 ## Project Structure
+
+```
 ML_project/
-├── Models/                  # Saved model weights
-├── ConvoAutoencoder.ipynb   # ConvAE implementation
-├── ConvoLSTMAutoencoder.ipynb # ConvLSTMAE implementation
-├── VariationalAutoencoder.ipynb # VAE implementation
-└── COMPARATIVE ANALYSIS...pdf   # Full paper
+├── Models/                                    # Saved model weights (.pth)
+├── ConvoAutoencoder.ipynb                     # CAE implementation
+├── ConvoLSTMautoencoder.ipynb                 # ConvLSTM-AE implementation
+├── VariationalAutoencoder.ipynb               # V-CAE implementation
+└── COMPARATIVE ANALYSIS OF AUTOENCODER...pdf  # Full paper
+```
 
 ## Setup
 ```bash
